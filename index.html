@@ -114,13 +114,18 @@
     <div class="grid">
       <article class="card">
         <h3>Portal da Inclusão <span class="badge">em produção</span></h3>
-        <p>Solicitação e emissão das carteirinhas CIPTEA e Girassol, conforme a legislação federal, estadual e municipal. Atuei no desenvolvimento e na implantação, como integrante da equipe técnica. Correção de dados sem apagar o histórico, com versionamento e trilha de auditoria encadeada por SHA-256.</p>
-        <ul class="tags"><li>PHP</li><li>Vue.js</li><li>MySQL</li><li>PHPUnit</li><li>OpenAPI 3.1</li></ul>
+        <p>Solicitação e emissão das carteirinhas CIPTEA e Girassol, conforme a legislação federal, estadual e municipal. Atuei no desenvolvimento e na implantação, como integrante da equipe técnica. Correção de dados sem apagar o histórico, com versionamento e trilha de auditoria encadeada por SHA-256. Leitura de documentos por OCR, biometria facial 1:1 no navegador (MediaPipe/WebAssembly) e autenticação JWT.</p>
+        <ul class="tags"><li>PHP</li><li>Vue.js</li><li>MySQL</li><li>PHPUnit</li><li>OpenAPI 3.1</li><li>MediaPipe</li></ul>
       </article>
       <article class="card">
         <h3>Sistemas de caixa — Thermas Antônio Carlos</h3>
-        <p>Arrecadação de serviços com PIX e emissão de comprovantes em impressora térmica, com módulo de segurança e auditoria.</p>
-        <ul class="tags"><li>PHP 8</li><li>PIX</li><li>CI/CD</li></ul>
+        <p>Arrecadação de serviços com PIX e emissão de comprovantes em impressora térmica, com módulo de segurança e auditoria. Testes ponta a ponta com Playwright simulando o caixa e o terminal do cliente em tempo real.</p>
+        <ul class="tags"><li>PHP 8</li><li>PIX</li><li>Playwright</li><li>CI/CD</li></ul>
+      </article>
+      <article class="card">
+        <h3>SIG-Parcerias</h3>
+        <p>Plataforma eletrônica de gestão de parcerias e emendas parlamentares do município, conforme o MROSC (Lei 13.019/2014), com integrações ao Transferegov e ao SICOM/TCE-MG.</p>
+        <ul class="tags"><li>PHP</li><li>Vue.js</li><li>Tailwind CSS</li><li>MySQL</li></ul>
       </article>
       <article class="card">
         <h3>Helpdesk de TI</h3>
@@ -164,6 +169,16 @@
     <p class="sub">Código aberto, no GitHub.</p>
     <div class="grid">
       <article class="card">
+        <h3><a href="https://github.com/vhpontes/AutoViP">AutoViP</a></h3>
+        <p>Plugin para servidores de Minecraft (Paper 1.21): VIP por códigos de uso único, expiração automática, recompensas e SQLite ou MySQL. Criado em 2012 e reescrito em 2026.</p>
+        <ul class="tags"><li>Java 21</li><li>Paper API</li><li>JUnit</li><li>GitHub Actions</li></ul>
+      </article>
+      <article class="card">
+        <h3><a href="https://github.com/vhpontes/multiscreen-sync-playwright">multiscreen-sync-playwright</a></h3>
+        <p>Demonstração de testes ponta a ponta de duas telas sincronizadas (caixa e tablet do cliente) por Server-Sent Events.</p>
+        <ul class="tags"><li>Playwright</li><li>TypeScript</li><li>Node.js</li><li>SSE</li></ul>
+      </article>
+      <article class="card">
         <h3><a href="https://github.com/vhpontes/WheaSentinel">WheaSentinel</a></h3>
         <p>Monitor flutuante para Windows que mostra temperatura e carga de CPU e GPU e alerta erros de barramento PCIe (WHEA-Logger, ID 17) lidos do Log de Eventos.</p>
         <ul class="tags"><li>C++17</li><li>Win32 API</li></ul>
@@ -195,7 +210,7 @@
     <h2>Tecnologias e práticas</h2>
     <dl class="stack">
       <dt>Principais</dt>
-      <dd>PHP · Vue.js · JavaScript · MySQL / MariaDB · PostgreSQL · Docker · PHPUnit · OpenAPI · Git e CI/CD</dd>
+      <dd>PHP · Vue.js · React · JavaScript / TypeScript · MySQL / MariaDB · PostgreSQL · Docker · PHPUnit · Playwright · OpenAPI · Git e CI/CD</dd>
       <dt>Infraestrutura</dt>
       <dd>Red Hat Enterprise Linux · Oracle Database · Solaris · Windows Active Directory · FortiGate</dd>
       <dt>Também</dt>

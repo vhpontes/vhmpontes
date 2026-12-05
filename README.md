@@ -25,8 +25,9 @@ Além do desenvolvimento, atuo em infraestrutura: instalação, configuração, 
 
 > O código-fonte pertence ao município e fica em repositórios privados.
 
-- **Portal da Inclusão** — solicitação e emissão das carteirinhas CIPTEA e Girassol, conforme a legislação federal, estadual e municipal. Em produção. Atuei no desenvolvimento e na implantação, como integrante da equipe técnica. Correção de dados sem apagar o histórico, com versionamento e trilha de auditoria encadeada por SHA-256.<br/>`PHP` `Vue.js` `MySQL` `PHPUnit` `OpenAPI 3.1`
-- **Sistemas de caixa — Thermas Antônio Carlos** — arrecadação de serviços com PIX e emissão de comprovantes em impressora térmica, com módulo de segurança e auditoria.<br/>`PHP 8` `PIX` `CI/CD`
+- **Portal da Inclusão** — solicitação e emissão das carteirinhas CIPTEA e Girassol, conforme a legislação federal, estadual e municipal. Em produção. Atuei no desenvolvimento e na implantação, como integrante da equipe técnica. Correção de dados sem apagar o histórico, com versionamento e trilha de auditoria encadeada por SHA-256. Leitura de documentos por OCR, biometria facial 1:1 no navegador (MediaPipe/WebAssembly) e autenticação JWT.<br/>`PHP` `Vue.js` `MySQL` `PHPUnit` `OpenAPI 3.1` `MediaPipe`
+- **Sistemas de caixa — Thermas Antônio Carlos** — arrecadação de serviços com PIX e emissão de comprovantes em impressora térmica, com módulo de segurança e auditoria. Testes ponta a ponta com Playwright simulando o caixa e o terminal do cliente em tempo real.<br/>`PHP 8` `PIX` `Playwright` `CI/CD`
+- **SIG-Parcerias** — plataforma eletrônica de gestão de parcerias e emendas parlamentares do município, conforme o MROSC (Lei 13.019/2014), com integrações ao Transferegov e ao SICOM/TCE-MG.<br/>`PHP` `Vue.js` `Tailwind CSS` `MySQL`
 - **Helpdesk de TI** — abertura e acompanhamento de chamados de suporte de TI.
 - **GED** — gestão eletrônica de documentos.
 
@@ -51,6 +52,8 @@ Instalação, configuração, administração e manutenção de:
 
 ### Projetos pessoais (código aberto)
 
+- **[AutoViP](https://github.com/vhpontes/AutoViP)** — plugin para servidores de Minecraft (Paper 1.21): VIP por códigos de uso único, expiração automática, recompensas e SQLite ou MySQL. Criado em 2012 e reescrito em 2026.<br/>`Java 21` `Paper API` `JUnit` `GitHub Actions`
+- **[multiscreen-sync-playwright](https://github.com/vhpontes/multiscreen-sync-playwright)** — demonstração de testes ponta a ponta de duas telas sincronizadas (caixa e tablet do cliente) por Server-Sent Events.<br/>`Playwright` `TypeScript` `Node.js` `SSE`
 - **[WheaSentinel](https://github.com/vhpontes/WheaSentinel)** — monitor flutuante para Windows que mostra temperatura e carga de CPU e GPU e alerta erros de barramento PCIe (WHEA-Logger, ID 17) lidos do Log de Eventos.<br/>`C++17` `Win32 API`
 - **[PDVPrinterSim](https://github.com/vhpontes/PDVPrinterSim)** — emulador visual de impressora térmica de rede (TCP/IP) que interpreta comandos ESC/POS, para testar impressão sem o equipamento.<br/>`C++` `SFML`
 - **[JustA2DGame](https://github.com/vhpontes/JustA2DGame)** — jogo 2D em Java puro, feito para estudar game loop, animação de sprites, colisão e pathfinding.<br/>`Java`
@@ -59,7 +62,7 @@ Instalação, configuração, administração e manutenção de:
 
 ### Tecnologias
 
-**Principais:** PHP · Vue.js · JavaScript · MySQL / MariaDB · PostgreSQL · Docker · PHPUnit · OpenAPI · Git e CI/CD<br/>
+**Principais:** PHP · Vue.js · React · JavaScript / TypeScript · MySQL / MariaDB · PostgreSQL · Docker · PHPUnit · Playwright · OpenAPI · Git e CI/CD<br/>
 **Infraestrutura:** Red Hat Enterprise Linux · Oracle Database · Solaris · Windows Active Directory · FortiGate<br/>
 **Também:** Java · C++ · Lua<br/>
 **Práticas:** ADRs · diagramas C4 · docs-as-code · LGPD · acessibilidade (WCAG 2.1, eMAG) · desenvolvimento assistido por IA com revisão e verificação
