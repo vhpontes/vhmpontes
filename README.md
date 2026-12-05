@@ -1,81 +1,69 @@
 <div align="center">
-  <h1 align="center">Victor Hugo Manata Pontes</h1>
-  <h3 align="center">Systems Analyst // Software Developer</h3>
-  
-  <p align="center">
-    <b>Build. Code. Create.</b>
-  </p>
 
-  <!-- BOTÃO PARA O SEU NOVO SITE (Substitua SEU-USUARIO/SEU-REPO pelo link real do GitHub Pages) -->
-  <a href="https://vhpontes.github.io/vhpontes/">
-    <img src="https://img.shields.io/badge/Acessar_Dossiê_Técnico-0F172A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="Dossiê Interativo" height="40" />
-  </a>
-  
-  <br/><br/>
+# Victor Hugo Manata Pontes
 
-  <!-- Redes Sociais -->
-  <a href="https://www.linkedin.com/in/victor-hugo-manata-pontes-2aa578227/">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white" />
-  </a>
-  <a href="mailto:vhpontes@gmail.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white" />
-  </a>
-  <a href="https://discord.gg/AHpuFxb4Za">
-    <img src="https://img.shields.io/badge/Discord-7289DA?style=flat-square&logo=discord&logoColor=white" />
-  </a>
+**Analista de Sistemas · Desenvolvimento Full-Stack e Infraestrutura**<br/>
+Prefeitura Municipal de Poços de Caldas (MG) · Criador da M-Labs
+
+[![Portfólio](https://img.shields.io/badge/Portfólio-0F172A?style=for-the-badge&logo=githubpages&logoColor=white)](https://vhpontes.github.io/vhpontes/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/vhpontes/)
+[![E-mail](https://img.shields.io/badge/E--mail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:vhpontes@gmail.com)
+
 </div>
 
 ---
 
-### 👨‍💻 About Me
+### Sobre
 
-I'm a passionate software developer who loves to **build, code, and create**. My journey ranges from high-level web architecture to low-level game development loops.
+Sou analista de sistemas na Prefeitura Municipal de Poços de Caldas, onde desenvolvo sistemas de gestão pública usados por cidadãos e servidores. Sou formado em Ciência da Computação, com pós-graduação pela PUC Minas.
 
-* 🔭 **Current Focus:** Developing a Cloud-based Multi-POS (Point of Sale) System (2025).
-* 🌱 **Always Learning:** Constantly looking for new challenges in System Analysis and Architecture.
-* 🪚 **Offline Mode:** When I'm not programming, I enjoy taking on **woodworking projects** and **mountain biking**.
+Trabalho com software público que precisa ser auditável: trilha de auditoria, conformidade com a LGPD, acessibilidade e documentação versionada junto com o código (ADRs, diagramas C4, OpenAPI).
+
+Além do desenvolvimento, atuo em infraestrutura: instalação, configuração, administração e manutenção de servidores Red Hat com espelhamento, bancos de dados Oracle, Solaris, Windows Active Directory e firewalls FortiGate, além da rede do projeto Cidade Digital.
+
+### Sistemas que desenvolvi na Prefeitura
+
+> O código-fonte pertence ao município e fica em repositórios privados.
+
+- **Portal da Inclusão** — solicitação e emissão das carteirinhas CIPTEA e Girassol, conforme a legislação federal, estadual e municipal. Em produção. Atuei no desenvolvimento e na implantação, como integrante da equipe técnica. Correção de dados sem apagar o histórico, com versionamento e trilha de auditoria encadeada por SHA-256.<br/>`PHP` `Vue.js` `MySQL` `PHPUnit` `OpenAPI 3.1`
+- **Sistemas de caixa — Thermas Antônio Carlos** — arrecadação de serviços com PIX e emissão de comprovantes em impressora térmica, com módulo de segurança e auditoria.<br/>`PHP 8` `PIX` `CI/CD`
+- **Helpdesk de TI** — abertura e acompanhamento de chamados de suporte de TI.
+- **GED** — gestão eletrônica de documentos.
+
+### Infraestrutura e administração de sistemas
+
+**Projeto Cidade Digital — Prefeitura Municipal de Poços de Caldas**<br/>
+Wi-Fi gratuito em praças e conexão de escolas, creches e postos de saúde por links dedicados de rádio: implantação, administração e manutenção da rede e, depois, substituição dessa infraestrutura por links dedicados de fibra óptica terceirizados. Projeto iniciado em 2009; atuei como chefe da Seção de Informática da Prefeitura.
+
+Instalação, configuração, administração e manutenção de:
+
+- **Red Hat Enterprise Linux** em servidores com espelhamento
+- **Oracle Database**
+- **Solaris**
+- **Windows Active Directory**
+- **Firewall appliance FortiGate**
+
+### Reconhecimentos e imprensa
+
+- **Votos de Congratulações da Câmara Municipal de Poços de Caldas** (Requerimento nº 3078/2026, Ofício nº 717/2026, de 19/08/2026), pela contribuição para a modernização tecnológica do Município e pela atuação no desenvolvimento e na implantação do Portal da Inclusão. [Registro na Câmara](https://siave.pocosdecaldas.mg.leg.br/Vereadores/Proposituras/51?documento=1001)
+- **Jornal Mantiqueira** (10/07/2026) — apresentação do Portal da Inclusão à população, como integrante da equipe técnica. [Matéria](https://www.jornalmantiqueira.com.br/2026/07/10/encontro-reforca-direitos-e-orienta-populacao-sobre-acesso-ao-portal-da-inclusao/)
+- **Prefeitura de Poços de Caldas** (09/05/2013) — ampliação da internet pública gratuita do projeto Cidade Digital. [Notícia](https://pocosdecaldas.mg.gov.br/noticias/mais-tres-bairros-e-parque-municipal-recebem-internet-publica-gratuita/)
+
+### Projetos pessoais (código aberto)
+
+- **[WheaSentinel](https://github.com/vhpontes/WheaSentinel)** — monitor flutuante para Windows que mostra temperatura e carga de CPU e GPU e alerta erros de barramento PCIe (WHEA-Logger, ID 17) lidos do Log de Eventos.<br/>`C++17` `Win32 API`
+- **[PDVPrinterSim](https://github.com/vhpontes/PDVPrinterSim)** — emulador visual de impressora térmica de rede (TCP/IP) que interpreta comandos ESC/POS, para testar impressão sem o equipamento.<br/>`C++` `SFML`
+- **[JustA2DGame](https://github.com/vhpontes/JustA2DGame)** — jogo 2D em Java puro, feito para estudar game loop, animação de sprites, colisão e pathfinding.<br/>`Java`
+- **[AStartPathFindingDemo](https://github.com/vhpontes/AStartPathFindingDemo)** — demonstração visual do algoritmo de busca A*.<br/>`Java`
+- **[TwitchIRCDing](https://github.com/vhpontes/TwitchIRCDing)** — aplicativo de bandeja que toca um som a cada nova mensagem no chat da Twitch, via IRC.<br/>`Java` `PircBotX`
+
+### Tecnologias
+
+**Principais:** PHP · Vue.js · JavaScript · MySQL / MariaDB · PostgreSQL · Docker · PHPUnit · OpenAPI · Git e CI/CD<br/>
+**Infraestrutura:** Red Hat Enterprise Linux · Oracle Database · Solaris · Windows Active Directory · FortiGate<br/>
+**Também:** Java · C++ · Lua<br/>
+**Práticas:** ADRs · diagramas C4 · docs-as-code · LGPD · acessibilidade (WCAG 2.1, eMAG) · desenvolvimento assistido por IA com revisão e verificação
 
 ---
 
-### 🛠️ Tech Stack & Tools
-
-**Core Languages**
-<div style="display: flex; flex-wrap: wrap; gap: 5px;">
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" />
-  <img src="https://img.shields.io/badge/C++-00599C?style=flat-square&logo=c%2B%2B&logoColor=white" />
-  <img src="https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white" />
-  <img src="https://img.shields.io/badge/Lua-2C2D72?style=flat-square&logo=lua&logoColor=white" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" />
-</div>
-
-**Data & Systems**
-<div style="display: flex; flex-wrap: wrap; gap: 5px;">
-  <img src="https://img.shields.io/badge/PostgreSQL-336791?style=flat-square&logo=postgresql&logoColor=white" />
-  <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" />
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" />
-  <img src="https://img.shields.io/badge/Aseprite-7D92A3?style=flat-square&logo=aseprite&logoColor=white" />
-</div>
-
----
-
-### 🚀 Featured Projects
-
-| Project | Description | Tech |
-| :--- | :--- | :--- |
-| **[JustA2DGame](https://github.com/vhpontes/JustA2DGame)** | A journey into the fundamentals of game development: game loops, sprite animation, and collision detection. A retro-style learning quest. | `Java` `GameDev` |
-| **[PDVPrinterSim](https://github.com/vhpontes/PDVPrinterSim)** | Visual thermal printer emulator simulating raw TCP/IP network printing and ESC/POS command parsing. Hardware-free debugging. | `C++` `SFML` `TCP/IP` |
-
----
-
-### 📈 GitHub Stats
-
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=vhpontes&show_icons=true&theme=dracula&hide_border=true" height="150" alt="stats graph"  />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=vhpontes&layout=compact&theme=dracula&hide_border=true" height="150" alt="languages graph" />
-</div>
-
-<br/>
-
-<div align="center">
-  <i>"Create and code something amazing! ✨"</i>
-</div>
+<sub>Fora do código: marcenaria e mountain bike.</sub>
