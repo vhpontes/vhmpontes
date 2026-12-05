@@ -27,9 +27,12 @@ Além do desenvolvimento, atuo em infraestrutura: instalação, configuração, 
 
 - **Portal da Inclusão** — solicitação e emissão das carteirinhas CIPTEA e Girassol, conforme a legislação federal, estadual e municipal. Em produção. Atuei no desenvolvimento e na implantação, como integrante da equipe técnica. Correção de dados sem apagar o histórico, com versionamento e trilha de auditoria encadeada por SHA-256. Leitura de documentos por OCR, biometria facial 1:1 no navegador (MediaPipe/WebAssembly) e autenticação JWT.<br/>`PHP` `Vue.js` `MySQL` `PHPUnit` `OpenAPI 3.1` `MediaPipe`
 - **Sistemas de caixa — Thermas Antônio Carlos** — arrecadação de serviços com PIX e emissão de comprovantes em impressora térmica, com módulo de segurança e auditoria. Testes ponta a ponta com Playwright simulando o caixa e o terminal do cliente em tempo real.<br/>`PHP 8` `PIX` `Playwright` `CI/CD`
-- **SIG-Parcerias** — plataforma eletrônica de gestão de parcerias e emendas parlamentares do município, conforme o MROSC (Lei 13.019/2014), com integrações ao Transferegov e ao SICOM/TCE-MG.<br/>`PHP` `Vue.js` `Tailwind CSS` `MySQL`
 - **Helpdesk de TI** — abertura e acompanhamento de chamados de suporte de TI.
 - **GED** — gestão eletrônica de documentos.
+
+### Análise e documentação de sistemas
+
+- **SIG-Parcerias** — análise de sistema e documentação técnica da plataforma eletrônica de gestão de parcerias e emendas parlamentares do município, conforme o MROSC (Lei 13.019/2014), com integrações ao Transferegov e ao SICOM/TCE-MG.
 
 ### Infraestrutura e administração de sistemas
 
