@@ -1,414 +1,230 @@
 <!DOCTYPE html>
-<html lang="pt-BR" class="scroll-smooth">
+<html lang="pt-BR">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Victor Hugo Manata Pontes | Systems Analyst</title>
-    
-    <!-- Tailwind CSS -->
-    <script src="https://cdn.tailwindcss.com"></script>
-    
-    <!-- Chart.js -->
-    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
-    
-    <!-- Fonts & Icons -->
-    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;700&family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
-    
-    <style>
-        :root {
-            --bg-dark: #0f172a;
-            --accent-blue: #3b82f6;
-            --accent-green: #10b981;
-            --accent-purple: #8b5cf6;
-        }
-        
-        body {
-            font-family: 'Inter', sans-serif;
-            background-color: var(--bg-dark);
-            color: #f1f5f9;
-            background-image: 
-                radial-gradient(at 0% 0%, rgba(59, 130, 246, 0.15) 0px, transparent 50%),
-                radial-gradient(at 100% 100%, rgba(139, 92, 246, 0.15) 0px, transparent 50%);
-            background-attachment: fixed;
-        }
-        
-        .mono-font { font-family: 'JetBrains Mono', monospace; }
-        
-        /* Glass Effect */
-        .glass-panel {
-            background: rgba(30, 41, 59, 0.4);
-            backdrop-filter: blur(12px);
-            -webkit-backdrop-filter: blur(12px);
-            border: 1px solid rgba(148, 163, 184, 0.1);
-            transition: all 0.3s ease;
-        }
-        
-        .glass-panel:hover {
-            border-color: rgba(59, 130, 246, 0.4);
-            transform: translateY(-2px);
-            box-shadow: 0 10px 40px -10px rgba(0,0,0,0.5);
-        }
-
-        /* Timeline Dot Pulse */
-        .pulse-dot {
-            box-shadow: 0 0 0 0 rgba(59, 130, 246, 0.7);
-            animation: pulse-blue 2s infinite;
-        }
-        
-        @keyframes pulse-blue {
-            0% { transform: scale(0.95); box-shadow: 0 0 0 0 rgba(59, 130, 246, 0.7); }
-            70% { transform: scale(1); box-shadow: 0 0 0 10px rgba(59, 130, 246, 0); }
-            100% { transform: scale(0.95); box-shadow: 0 0 0 0 rgba(59, 130, 246, 0); }
-        }
-
-        /* Syntax Highlighting Colors */
-        .code-keyword { color: #c084fc; } /* purple */
-        .code-function { color: #60a5fa; } /* blue */
-        .code-string { color: #4ade80; } /* green */
-        .code-class { color: #facc15; } /* yellow */
-    </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Victor Hugo Manata Pontes | Analista de Sistemas</title>
+<meta name="description" content="Victor Hugo Manata Pontes — analista de sistemas na Prefeitura Municipal de Poços de Caldas (MG). Desenvolvimento full-stack (PHP, Vue.js, MySQL) e infraestrutura (Red Hat, Oracle, Solaris, Active Directory, FortiGate).">
+<meta property="og:title" content="Victor Hugo Manata Pontes | Analista de Sistemas">
+<meta property="og:description" content="Sistemas de gestão pública auditáveis: PHP, Vue.js, MySQL, LGPD e acessibilidade.">
+<meta property="og:type" content="profile">
+<meta name="theme-color" content="#0f172a">
+<style>
+  :root{
+    --bg:#0f172a; --panel:#111c33; --line:#1e2b47; --text:#e2e8f0; --muted:#94a3b8;
+    --accent:#60a5fa; --green:#34d399; --radius:14px;
+    --mono:ui-monospace,SFMono-Regular,"JetBrains Mono",Menlo,Consolas,monospace;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;background:var(--bg);color:var(--text);
+    font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
+    background-image:radial-gradient(at 0% 0%,rgba(96,165,250,.12) 0,transparent 55%),
+                     radial-gradient(at 100% 100%,rgba(52,211,153,.08) 0,transparent 55%);
+    background-attachment:fixed}
+  a{color:var(--accent);text-decoration:none}
+  a:hover{text-decoration:underline}
+  .wrap{max-width:860px;margin:0 auto;padding:0 20px}
+  nav{position:sticky;top:0;z-index:5;background:rgba(15,23,42,.85);backdrop-filter:blur(10px);
+    -webkit-backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+  nav .wrap{display:flex;gap:18px;align-items:center;height:52px;overflow-x:auto;white-space:nowrap}
+  nav .brand{font-family:var(--mono);font-weight:700;color:var(--text);margin-right:auto}
+  nav a{font-size:14px;color:var(--muted)}
+  header{padding:64px 0 40px}
+  .kicker{font-family:var(--mono);font-size:13px;color:var(--green);letter-spacing:.04em;margin:0 0 10px}
+  h1{font-size:clamp(30px,6vw,46px);line-height:1.1;margin:0 0 12px;letter-spacing:-.02em}
+  .role{font-size:clamp(17px,2.6vw,20px);color:var(--muted);margin:0 0 6px}
+  .place{font-size:15px;color:var(--muted);margin:0 0 26px}
+  .btns{display:flex;flex-wrap:wrap;gap:10px}
+  .btn{display:inline-flex;align-items:center;gap:8px;padding:10px 16px;border-radius:10px;
+    border:1px solid var(--line);background:var(--panel);color:var(--text);font-size:15px;font-weight:600}
+  .btn:hover{border-color:var(--accent);text-decoration:none}
+  .btn.primary{background:var(--accent);border-color:var(--accent);color:#0b1220}
+  section{padding:34px 0;border-top:1px solid var(--line)}
+  h2{font-size:22px;margin:0 0 6px}
+  .sub{color:var(--muted);margin:0 0 22px;font-size:15px}
+  p{margin:0 0 14px}
+  .grid{display:grid;gap:14px;grid-template-columns:1fr}
+  @media(min-width:680px){.grid{grid-template-columns:1fr 1fr}}
+  .card{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);padding:18px 18px 16px}
+  .card h3{font-size:17px;margin:0 0 6px}
+  .card p{font-size:15px;color:#cbd5e1;margin:0 0 12px}
+  .badge{display:inline-block;font-size:12px;font-weight:600;padding:2px 8px;border-radius:999px;
+    background:rgba(52,211,153,.12);color:var(--green);margin-left:6px;vertical-align:2px}
+  .tags{display:flex;flex-wrap:wrap;gap:6px;margin:0;padding:0;list-style:none}
+  .tags li{font-family:var(--mono);font-size:12px;padding:3px 8px;border-radius:6px;
+    background:#0b1324;border:1px solid var(--line);color:#a5b4fc}
+  .note{font-size:14px;color:var(--muted);border-left:3px solid var(--line);padding-left:12px;margin:0 0 18px}
+  .infra{list-style:none;margin:0;padding:4px 18px}
+  .infra li{display:flex;flex-wrap:wrap;justify-content:space-between;gap:2px 12px;padding:12px 0;border-bottom:1px solid var(--line)}
+  .infra li:last-child{border-bottom:0}
+  .infra span{color:var(--muted);font-size:15px}
+  .stack dt{font-weight:700;margin-top:12px}
+  .stack dd{margin:4px 0 0;color:#cbd5e1}
+  .edu{list-style:none;margin:0;padding:0}
+  .edu li{padding:12px 0;border-bottom:1px solid var(--line)}
+  .edu li:last-child{border-bottom:0}
+  .edu strong{display:block}
+  .edu span{color:var(--muted);font-size:15px}
+  footer{border-top:1px solid var(--line);padding:28px 0 40px;color:var(--muted);font-size:14px}
+  footer .links{display:flex;flex-wrap:wrap;gap:16px;margin-bottom:10px}
+</style>
 </head>
-<body class="overflow-x-hidden">
+<body>
 
-    <!-- Navbar -->
-    <nav class="fixed w-full z-50 bg-slate-900/90 backdrop-blur border-b border-slate-800">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="flex items-center justify-between h-16">
-                <div class="flex items-center gap-3">
-                    <div class="w-3 h-3 bg-green-500 rounded-full animate-pulse"></div>
-                    <span class="mono-font font-bold text-slate-200 tracking-tight">SYS.ROOT: <span class="text-blue-400">VHMP</span></span>
-                </div>
-                <div class="hidden md:flex space-x-8 text-sm mono-font">
-                    <a href="#about" class="text-slate-400 hover:text-white transition-colors">./Profile</a>
-                    <a href="#timeline" class="text-slate-400 hover:text-white transition-colors">./Log</a>
-                    <a href="#skills" class="text-slate-400 hover:text-white transition-colors">./Metrics</a>
-                    <a href="#projects" class="text-slate-400 hover:text-white transition-colors">./Projects</a>
-                </div>
-                <a href="https://linkedin.com/in/victorhugomanatapontes" target="_blank" class="px-4 py-1.5 text-xs font-bold bg-blue-600 hover:bg-blue-500 rounded text-white transition-colors">
-                    CONNECT
-                </a>
-            </div>
-        </div>
-    </nav>
+<nav aria-label="Seções">
+  <div class="wrap">
+    <span class="brand">vhpontes</span>
+    <a href="#sobre">Sobre</a>
+    <a href="#sistemas">Sistemas</a>
+    <a href="#infra">Infraestrutura</a>
+    <a href="#reconhecimentos">Reconhecimentos</a>
+    <a href="#projetos">Projetos</a>
+    <a href="#tecnologias">Tecnologias</a>
+    <a href="#formacao">Formação</a>
+  </div>
+</nav>
 
-    <!-- Hero Section -->
-    <section id="about" class="pt-32 pb-20 relative overflow-hidden">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid lg:grid-cols-2 gap-12 items-center">
-            
-            <!-- Text Info -->
-            <div class="relative z-10">
-                <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-blue-900/30 border border-blue-500/30 text-blue-300 text-xs font-bold mb-6 mono-font">
-                    <span class="w-2 h-2 bg-blue-400 rounded-full"></span>
-                    SYSTEMS ANALYST // FULL STACK
-                </div>
-                <h1 class="text-5xl md:text-7xl font-extrabold tracking-tight mb-6 leading-tight">
-                    VICTOR HUGO<br>
-                    <span class="text-transparent bg-clip-text bg-gradient-to-r from-blue-400 via-cyan-400 to-green-400">MANATA PONTES</span>
-                </h1>
-                <p class="text-lg text-slate-400 mb-8 max-w-xl leading-relaxed">
-                    Especialista em traduzir necessidades de negócio em arquiteturas de software robustas. Foco em escalabilidade, clean code e otimização de sistemas críticos.
-                </p>
-                
-                <div class="flex flex-wrap gap-4 text-sm mono-font">
-                    <div class="px-4 py-2 rounded bg-slate-800 border border-slate-700 text-slate-300">
-                        <span class="text-purple-400">const</span> location = <span class="text-green-400">"Brasil"</span>;
-                    </div>
-                    <div class="px-4 py-2 rounded bg-slate-800 border border-slate-700 text-slate-300">
-                        <span class="text-purple-400">let</span> status = <span class="text-green-400">"Open to Work"</span>;
-                    </div>
-                </div>
-            </div>
+<main class="wrap">
 
-            <!-- Code Visual -->
-            <div class="relative group perspective-1000">
-                <div class="absolute -inset-1 bg-gradient-to-r from-blue-600 to-purple-600 rounded-xl blur opacity-20 group-hover:opacity-40 transition duration-1000"></div>
-                <div class="relative bg-slate-900 rounded-xl border border-slate-800 p-6 shadow-2xl transform transition-transform group-hover:rotate-1">
-                    <div class="flex gap-2 mb-4 border-b border-slate-800 pb-4">
-                        <div class="w-3 h-3 rounded-full bg-red-500"></div>
-                        <div class="w-3 h-3 rounded-full bg-yellow-500"></div>
-                        <div class="w-3 h-3 rounded-full bg-green-500"></div>
-                        <div class="ml-auto mono-font text-xs text-slate-500">profile_controller.ts</div>
-                    </div>
-                    <pre class="mono-font text-sm leading-relaxed overflow-x-auto">
-<span class="code-keyword">class</span> <span class="code-class">SystemsAnalyst</span> <span class="code-keyword">implements</span> <span class="code-class">Developer</span> {
-  <span class="code-keyword">constructor</span>() {
-    <span class="code-keyword">this</span>.stack = [
-      <span class="code-string">'Node.js'</span>, <span class="code-string">'React'</span>, 
-      <span class="code-string">'SQL/NoSQL'</span>, <span class="code-string">'Docker'</span>,
-      <span class="code-string">'UML'</span>, <span class="code-string">'Cloud AWS'</span>
-    ];
-  }
-
-  <span class="code-keyword">async</span> <span class="code-function">solveProblem</span>(requirements) {
-    <span class="code-keyword">const</span> architecture = <span class="code-keyword">await</span> <span class="code-function">analyze</span>(requirements);
-    <span class="code-keyword">return</span> <span class="code-function">deploy</span>(architecture);
-  }
-}</pre>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Quick Stats -->
-    <div class="border-y border-slate-800 bg-slate-900/50">
-        <div class="max-w-7xl mx-auto px-4 grid grid-cols-2 md:grid-cols-4 gap-8 py-8">
-            <div class="text-center">
-                <div class="text-3xl font-bold text-white mb-1">5+</div>
-                <div class="text-xs text-slate-500 mono-font">ANOS DE EXP.</div>
-            </div>
-            <div class="text-center">
-                <div class="text-3xl font-bold text-white mb-1">20+</div>
-                <div class="text-xs text-slate-500 mono-font">PROJETOS ENTREGUES</div>
-            </div>
-            <div class="text-center">
-                <div class="text-3xl font-bold text-white mb-1">100%</div>
-                <div class="text-xs text-slate-500 mono-font">COMMITMENT</div>
-            </div>
-            <div class="text-center">
-                <div class="text-3xl font-bold text-white mb-1">∞</div>
-                <div class="text-xs text-slate-500 mono-font">VONTADE DE APRENDER</div>
-            </div>
-        </div>
+  <header>
+    <p class="kicker">// analista de sistemas · full-stack · infraestrutura</p>
+    <h1>Victor Hugo Manata Pontes</h1>
+    <p class="role">Do servidor à interface: desenvolvimento e infraestrutura para sistemas públicos auditáveis.</p>
+    <p class="place">Prefeitura Municipal de Poços de Caldas (MG) · Criador da M-Labs</p>
+    <div class="btns">
+      <a class="btn primary" href="https://www.linkedin.com/in/vhpontes/" rel="me">LinkedIn</a>
+      <a class="btn" href="https://github.com/vhpontes" rel="me">GitHub</a>
+      <a class="btn" href="mailto:vhpontes@gmail.com">E-mail</a>
     </div>
+  </header>
 
-    <!-- Timeline Section -->
-    <section id="timeline" class="py-20 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div class="mb-12">
-            <h2 class="text-3xl font-bold text-white mb-2">Log de Carreira</h2>
-            <p class="text-slate-400">Histórico de compilação e execução profissional.</p>
-        </div>
+  <section id="sobre">
+    <h2>Sobre</h2>
+    <p>Sou analista de sistemas na Prefeitura Municipal de Poços de Caldas, onde desenvolvo sistemas de gestão pública usados por cidadãos e servidores.</p>
+    <p>Trabalho com software público que precisa ser auditável: trilha de auditoria, conformidade com a LGPD, acessibilidade e documentação versionada junto com o código, com registros de decisão (ADRs), diagramas C4 e especificação OpenAPI.</p>
+    <p>Além do desenvolvimento, atuo em infraestrutura: instalação, configuração, administração e manutenção de servidores Red Hat com espelhamento, bancos de dados Oracle, Solaris, Windows Active Directory e firewalls FortiGate, além da rede do projeto Cidade Digital.</p>
+    <p>Também mantenho a M-Labs, minha marca para projetos independentes.</p>
+  </section>
 
-        <div class="relative border-l-2 border-slate-800 ml-4 space-y-12">
-            <!-- Item 1 -->
-            <div class="relative pl-12 group">
-                <div class="absolute -left-[9px] top-0 w-4 h-4 bg-blue-500 rounded-full pulse-dot"></div>
-                <div class="glass-panel p-6 rounded-xl">
-                    <span class="text-blue-400 text-xs font-bold mono-font mb-2 block">ATUALIDADE</span>
-                    <h3 class="text-xl font-bold text-white">Analista de Sistemas Sênior</h3>
-                    <p class="text-slate-400 mt-2 text-sm">
-                        Liderança técnica em projetos de arquitetura distribuída. Responsável pelo levantamento de requisitos, modelagem de dados e definição de stack tecnológico.
-                    </p>
-                    <div class="flex gap-2 mt-4">
-                        <span class="px-2 py-1 bg-slate-800 text-xs rounded text-slate-300">Arquitetura</span>
-                        <span class="px-2 py-1 bg-slate-800 text-xs rounded text-slate-300">Team Lead</span>
-                    </div>
-                </div>
-            </div>
+  <section id="sistemas">
+    <h2>Sistemas que desenvolvi na Prefeitura</h2>
+    <p class="sub">Prefeitura Municipal de Poços de Caldas</p>
+    <p class="note">O código-fonte pertence ao município e fica em repositórios privados.</p>
+    <div class="grid">
+      <article class="card">
+        <h3>Portal da Inclusão <span class="badge">em produção</span></h3>
+        <p>Solicitação e emissão das carteirinhas CIPTEA e Girassol, conforme a legislação federal, estadual e municipal. Atuei no desenvolvimento e na implantação, como integrante da equipe técnica. Correção de dados sem apagar o histórico, com versionamento e trilha de auditoria encadeada por SHA-256.</p>
+        <ul class="tags"><li>PHP</li><li>Vue.js</li><li>MySQL</li><li>PHPUnit</li><li>OpenAPI 3.1</li></ul>
+      </article>
+      <article class="card">
+        <h3>Sistemas de caixa — Thermas Antônio Carlos</h3>
+        <p>Arrecadação de serviços com PIX e emissão de comprovantes em impressora térmica, com módulo de segurança e auditoria.</p>
+        <ul class="tags"><li>PHP 8</li><li>PIX</li><li>CI/CD</li></ul>
+      </article>
+      <article class="card">
+        <h3>Helpdesk de TI</h3>
+        <p>Abertura e acompanhamento de chamados de suporte de TI.</p>
+      </article>
+      <article class="card">
+        <h3>GED</h3>
+        <p>Gestão eletrônica de documentos.</p>
+      </article>
+    </div>
+  </section>
 
-            <!-- Item 2 -->
-            <div class="relative pl-12 group">
-                <div class="absolute -left-[7px] top-0 w-3 h-3 bg-slate-700 rounded-full border border-slate-500 group-hover:bg-green-500 transition-colors"></div>
-                <div class="glass-panel p-6 rounded-xl">
-                    <span class="text-slate-500 text-xs font-bold mono-font mb-2 block">2020 - 2023</span>
-                    <h3 class="text-xl font-bold text-white">Full Stack Developer</h3>
-                    <p class="text-slate-400 mt-2 text-sm">
-                        Desenvolvimento ponta a ponta (Node.js/React). Implementação de APIs RESTful, integração com serviços de pagamento e otimização de queries SQL.
-                    </p>
-                </div>
-            </div>
+  <section id="infra">
+    <h2>Infraestrutura e administração de sistemas</h2>
+    <article class="card" style="margin-bottom:14px">
+      <h3>Projeto Cidade Digital</h3>
+      <p>Prefeitura Municipal de Poços de Caldas. Wi-Fi gratuito em praças e conexão de escolas, creches e postos de saúde por links dedicados de rádio: implantação, administração e manutenção da rede e, depois, substituição dessa infraestrutura por links dedicados de fibra óptica terceirizados. Projeto iniciado em 2009; atuei como chefe da Seção de Informática da Prefeitura.</p>
+      <ul class="tags"><li>Wi-Fi público</li><li>Links de rádio</li><li>Fibra óptica</li></ul>
+    </article>
+    <p class="sub">Instalação, configuração, administração e manutenção de:</p>
+    <ul class="infra card">
+      <li><strong>Red Hat Enterprise Linux</strong><span>servidores com espelhamento</span></li>
+      <li><strong>Oracle Database</strong><span>banco de dados</span></li>
+      <li><strong>Solaris</strong><span>sistema operacional de servidores</span></li>
+      <li><strong>Windows Active Directory</strong><span>serviço de diretório</span></li>
+      <li><strong>FortiGate</strong><span>firewall appliance</span></li>
+    </ul>
+  </section>
 
-            <!-- Item 3 -->
-            <div class="relative pl-12 group">
-                <div class="absolute -left-[7px] top-0 w-3 h-3 bg-slate-700 rounded-full border border-slate-500 group-hover:bg-purple-500 transition-colors"></div>
-                <div class="glass-panel p-6 rounded-xl">
-                    <span class="text-slate-500 text-xs font-bold mono-font mb-2 block">2018 - 2020</span>
-                    <h3 class="text-xl font-bold text-white">Formação Acadêmica</h3>
-                    <p class="text-slate-400 mt-2 text-sm">
-                        Graduação em Sistemas de Informação. Foco em Algoritmos, Estrutura de Dados e Engenharia de Software.
-                    </p>
-                </div>
-            </div>
-        </div>
-    </section>
+  <section id="reconhecimentos">
+    <h2>Reconhecimentos e imprensa</h2>
+    <ul class="infra card">
+      <li><strong>Votos de Congratulações — Câmara Municipal de Poços de Caldas</strong><span>Requerimento nº 3078/2026 (Ofício nº 717/2026, 19/08/2026): pela contribuição para a modernização tecnológica do Município e pela atuação no desenvolvimento e na implantação do Portal da Inclusão. <a href="https://siave.pocosdecaldas.mg.leg.br/Vereadores/Proposituras/51?documento=1001">Registro na Câmara</a></span></li>
+      <li><strong>Jornal Mantiqueira — 10/07/2026</strong><span>Apresentação do Portal da Inclusão à população, como integrante da equipe técnica. <a href="https://www.jornalmantiqueira.com.br/2026/07/10/encontro-reforca-direitos-e-orienta-populacao-sobre-acesso-ao-portal-da-inclusao/">Matéria</a></span></li>
+      <li><strong>Prefeitura de Poços de Caldas — 09/05/2013</strong><span>Ampliação da internet pública gratuita do projeto Cidade Digital. <a href="https://pocosdecaldas.mg.gov.br/noticias/mais-tres-bairros-e-parque-municipal-recebem-internet-publica-gratuita/">Notícia</a></span></li>
+    </ul>
+  </section>
 
-    <!-- Data Visualization Section -->
-    <section id="skills" class="py-20 bg-slate-900/50 border-y border-slate-800">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="mb-12 text-center">
-                <h2 class="text-3xl font-bold text-white mb-2">Métricas do Sistema</h2>
-                <p class="text-slate-400">Dashboard de competências técnicas e operacionais.</p>
-            </div>
+  <section id="projetos">
+    <h2>Projetos pessoais</h2>
+    <p class="sub">Código aberto, no GitHub.</p>
+    <div class="grid">
+      <article class="card">
+        <h3><a href="https://github.com/vhpontes/WheaSentinel">WheaSentinel</a></h3>
+        <p>Monitor flutuante para Windows que mostra temperatura e carga de CPU e GPU e alerta erros de barramento PCIe (WHEA-Logger, ID 17) lidos do Log de Eventos.</p>
+        <ul class="tags"><li>C++17</li><li>Win32 API</li></ul>
+      </article>
+      <article class="card">
+        <h3><a href="https://github.com/vhpontes/PDVPrinterSim">PDVPrinterSim</a></h3>
+        <p>Emulador visual de impressora térmica de rede (TCP/IP) que interpreta comandos ESC/POS, para testar impressão sem o equipamento.</p>
+        <ul class="tags"><li>C++</li><li>SFML</li></ul>
+      </article>
+      <article class="card">
+        <h3><a href="https://github.com/vhpontes/JustA2DGame">JustA2DGame</a></h3>
+        <p>Jogo 2D em Java puro, feito para estudar game loop, animação de sprites, colisão e pathfinding.</p>
+        <ul class="tags"><li>Java</li></ul>
+      </article>
+      <article class="card">
+        <h3><a href="https://github.com/vhpontes/AStartPathFindingDemo">AStartPathFindingDemo</a></h3>
+        <p>Demonstração visual do algoritmo de busca A*.</p>
+        <ul class="tags"><li>Java</li></ul>
+      </article>
+      <article class="card">
+        <h3><a href="https://github.com/vhpontes/TwitchIRCDing">TwitchIRCDing</a></h3>
+        <p>Aplicativo de bandeja que toca um som a cada nova mensagem no chat da Twitch, via IRC.</p>
+        <ul class="tags"><li>Java</li><li>PircBotX</li></ul>
+      </article>
+    </div>
+  </section>
 
-            <div class="grid lg:grid-cols-2 gap-8">
-                <!-- Chart 1 -->
-                <div class="glass-panel p-6 rounded-xl">
-                    <h4 class="text-sm font-bold text-slate-300 mb-6 mono-font border-b border-slate-700 pb-2">TECH_STACK_RADAR</h4>
-                    <div class="relative h-72 w-full">
-                        <canvas id="radarChart"></canvas>
-                    </div>
-                </div>
+  <section id="tecnologias">
+    <h2>Tecnologias e práticas</h2>
+    <dl class="stack">
+      <dt>Principais</dt>
+      <dd>PHP · Vue.js · JavaScript · MySQL / MariaDB · PostgreSQL · Docker · PHPUnit · OpenAPI · Git e CI/CD</dd>
+      <dt>Infraestrutura</dt>
+      <dd>Red Hat Enterprise Linux · Oracle Database · Solaris · Windows Active Directory · FortiGate</dd>
+      <dt>Também</dt>
+      <dd>Java · C++ · Lua</dd>
+      <dt>Práticas</dt>
+      <dd>ADRs · diagramas C4 · docs-as-code · LGPD · acessibilidade (WCAG 2.1, eMAG) · desenvolvimento assistido por IA com revisão e verificação</dd>
+    </dl>
+  </section>
 
-                <!-- Chart 2 -->
-                <div class="glass-panel p-6 rounded-xl">
-                    <h4 class="text-sm font-bold text-slate-300 mb-6 mono-font border-b border-slate-700 pb-2">WORKFLOW_DISTRIBUTION</h4>
-                    <div class="relative h-72 w-full flex items-center justify-center">
-                        <canvas id="doughnutChart"></canvas>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
+  <section id="formacao">
+    <h2>Formação</h2>
+    <ul class="edu">
+      <li><strong>Graduação em Ciência da Computação</strong></li>
+      <li><strong>Pós-graduação</strong><span>PUC Minas</span></li>
+    </ul>
+  </section>
 
-    <!-- Projects Section -->
-    <section id="projects" class="py-20 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div class="flex justify-between items-end mb-12">
-            <div>
-                <h2 class="text-3xl font-bold text-white mb-2">Repositório de Projetos</h2>
-                <p class="text-slate-400">Seleção de entregas de alto impacto.</p>
-            </div>
-            <a href="https://github.com/victorhugomanatapontes" target="_blank" class="hidden md:block text-blue-400 hover:text-white text-sm mono-font transition-colors">
-                Ver tudo no GitHub ->
-            </a>
-        </div>
+</main>
 
-        <div class="grid md:grid-cols-3 gap-6">
-            <!-- Project 1 -->
-            <div class="glass-panel p-6 rounded-xl flex flex-col h-full group">
-                <div class="flex justify-between items-start mb-4">
-                    <div class="p-3 bg-blue-900/20 rounded-lg text-blue-400 text-2xl">📊</div>
-                    <div class="flex gap-2">
-                        <span class="w-3 h-3 rounded-full bg-slate-700"></span>
-                        <span class="w-3 h-3 rounded-full bg-slate-700"></span>
-                    </div>
-                </div>
-                <h3 class="text-lg font-bold text-white mb-2 group-hover:text-blue-400 transition-colors">ERP Financeiro</h3>
-                <p class="text-slate-400 text-sm mb-4 flex-grow">
-                    Sistema de gestão financeira corporativa com dashboard em tempo real, emissão de NFe e conciliação bancária automática.
-                </p>
-                <div class="flex flex-wrap gap-2 text-xs mono-font text-slate-300 mt-auto">
-                    <span class="px-2 py-1 bg-slate-800 rounded">Node.js</span>
-                    <span class="px-2 py-1 bg-slate-800 rounded">React</span>
-                    <span class="px-2 py-1 bg-slate-800 rounded">PostgreSQL</span>
-                </div>
-            </div>
+<footer>
+  <div class="wrap">
+    <div class="links">
+      <a href="https://www.linkedin.com/in/vhpontes/" rel="me">LinkedIn</a>
+      <a href="https://github.com/vhpontes" rel="me">GitHub</a>
+      <a href="mailto:vhpontes@gmail.com">vhpontes@gmail.com</a>
+    </div>
+    © 2026 Victor Hugo Manata Pontes · Poços de Caldas, MG
+  </div>
+</footer>
 
-            <!-- Project 2 -->
-            <div class="glass-panel p-6 rounded-xl flex flex-col h-full group">
-                <div class="flex justify-between items-start mb-4">
-                    <div class="p-3 bg-purple-900/20 rounded-lg text-purple-400 text-2xl">🛒</div>
-                    <div class="flex gap-2">
-                        <span class="w-3 h-3 rounded-full bg-slate-700"></span>
-                        <span class="w-3 h-3 rounded-full bg-slate-700"></span>
-                    </div>
-                </div>
-                <h3 class="text-lg font-bold text-white mb-2 group-hover:text-purple-400 transition-colors">E-commerce Microservices</h3>
-                <p class="text-slate-400 text-sm mb-4 flex-grow">
-                    Refatoração de um monólito legado para arquitetura de microsserviços escalável usando Docker e Kubernetes.
-                </p>
-                <div class="flex flex-wrap gap-2 text-xs mono-font text-slate-300 mt-auto">
-                    <span class="px-2 py-1 bg-slate-800 rounded">Docker</span>
-                    <span class="px-2 py-1 bg-slate-800 rounded">K8s</span>
-                    <span class="px-2 py-1 bg-slate-800 rounded">RabbitMQ</span>
-                </div>
-            </div>
-
-            <!-- Project 3 -->
-            <div class="glass-panel p-6 rounded-xl flex flex-col h-full group">
-                <div class="flex justify-between items-start mb-4">
-                    <div class="p-3 bg-green-900/20 rounded-lg text-green-400 text-2xl">📱</div>
-                    <div class="flex gap-2">
-                        <span class="w-3 h-3 rounded-full bg-slate-700"></span>
-                        <span class="w-3 h-3 rounded-full bg-slate-700"></span>
-                    </div>
-                </div>
-                <h3 class="text-lg font-bold text-white mb-2 group-hover:text-green-400 transition-colors">App Logística</h3>
-                <p class="text-slate-400 text-sm mb-4 flex-grow">
-                    Aplicativo móvel para rastreamento de frota e otimização de rotas usando geolocalização e algoritmos de grafo.
-                </p>
-                <div class="flex flex-wrap gap-2 text-xs mono-font text-slate-300 mt-auto">
-                    <span class="px-2 py-1 bg-slate-800 rounded">React Native</span>
-                    <span class="px-2 py-1 bg-slate-800 rounded">Firebase</span>
-                    <span class="px-2 py-1 bg-slate-800 rounded">Google Maps API</span>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Footer / Contact -->
-    <footer class="bg-slate-950 border-t border-slate-900 pt-20 pb-10">
-        <div class="max-w-4xl mx-auto px-4 text-center">
-            <h2 class="text-2xl font-bold text-white mb-8">Inicializar Handshake?</h2>
-            <div class="flex flex-wrap justify-center gap-4 mb-12">
-                <a href="https://linkedin.com/in/victorhugomanatapontes" class="px-8 py-3 bg-blue-600 hover:bg-blue-500 text-white rounded font-bold transition-all shadow-lg shadow-blue-900/20">
-                    LinkedIn
-                </a>
-                <a href="https://github.com/victorhugomanatapontes" class="px-8 py-3 bg-slate-800 hover:bg-slate-700 text-white rounded font-bold transition-all border border-slate-700">
-                    GitHub
-                </a>
-                <a href="mailto:contato@exemplo.com" class="px-8 py-3 bg-slate-800 hover:bg-slate-700 text-white rounded font-bold transition-all border border-slate-700">
-                    Email
-                </a>
-            </div>
-            <p class="text-slate-600 text-xs mono-font">
-                VICTOR HUGO MANATA PONTES © 2025<br>
-                System.exit(0);
-            </p>
-        </div>
-    </footer>
-
-    <script>
-        // Configuração Comum dos Gráficos
-        Chart.defaults.color = '#64748b';
-        Chart.defaults.font.family = "'JetBrains Mono', monospace";
-
-        // Radar Chart (Tech Stack)
-        const ctxRadar = document.getElementById('radarChart').getContext('2d');
-        new Chart(ctxRadar, {
-            type: 'radar',
-            data: {
-                labels: ['Backend', 'Frontend', 'DevOps', 'Database', 'Architecture', 'Agile'],
-                datasets: [{
-                    label: 'Skill Level',
-                    data: [90, 75, 70, 85, 80, 85],
-                    backgroundColor: 'rgba(59, 130, 246, 0.2)',
-                    borderColor: '#3b82f6',
-                    pointBackgroundColor: '#fff',
-                    pointBorderColor: '#3b82f6',
-                    borderWidth: 2
-                }]
-            },
-            options: {
-                responsive: true,
-                maintainAspectRatio: false,
-                scales: {
-                    r: {
-                        angleLines: { color: 'rgba(255, 255, 255, 0.1)' },
-                        grid: { color: 'rgba(255, 255, 255, 0.1)' },
-                        pointLabels: { color: '#94a3b8', font: { size: 11 } },
-                        ticks: { display: false, backdropColor: 'transparent' }
-                    }
-                },
-                plugins: { legend: { display: false } }
-            }
-        });
-
-        // Doughnut Chart (Workflow)
-        const ctxDoughnut = document.getElementById('doughnutChart').getContext('2d');
-        new Chart(ctxDoughnut, {
-            type: 'doughnut',
-            data: {
-                labels: ['Coding', 'System Design', 'Meetings', 'Research'],
-                datasets: [{
-                    data: [45, 30, 15, 10],
-                    backgroundColor: [
-                        '#3b82f6', // Blue
-                        '#8b5cf6', // Purple
-                        '#64748b', // Slate
-                        '#10b981'  // Green
-                    ],
-                    borderWidth: 0,
-                    hoverOffset: 10
-                }]
-            },
-            options: {
-                responsive: true,
-                maintainAspectRatio: false,
-                plugins: {
-                    legend: { position: 'bottom', labels: { usePointStyle: true, padding: 20 } }
-                },
-                cutout: '70%'
-            }
-        });
-    </script>
 </body>
 </html>
