@@ -57,6 +57,7 @@ Instalação, configuração, administração e manutenção de:
 
 - **[AutoViP](https://github.com/vhpontes/AutoViP)** — plugin para servidores de Minecraft (Paper 1.21): VIP por códigos de uso único, expiração automática, recompensas e SQLite ou MySQL. Criado em 2012 e reescrito em 2026.<br/>`Java 21` `Paper API` `JUnit` `GitHub Actions`
 - **[multiscreen-sync-playwright](https://github.com/vhpontes/multiscreen-sync-playwright)** — demonstração de testes ponta a ponta de duas telas sincronizadas (caixa e tablet do cliente) por Server-Sent Events.<br/>`Playwright` `TypeScript` `Node.js` `SSE`
+- **[orcamento-lajes-fortran](https://github.com/vhpontes/orcamento-lajes-fortran)** — orçamento de lajes de concreto no terminal: volume, materiais por fck, mão de obra e custo total. Escrito em 2014 e revisado em 2026.<br/>`Fortran` `gfortran` `GitHub Actions`
 - **[WheaSentinel](https://github.com/vhpontes/WheaSentinel)** — monitor flutuante para Windows que mostra temperatura e carga de CPU e GPU e alerta erros de barramento PCIe (WHEA-Logger, ID 17) lidos do Log de Eventos.<br/>`C++17` `Win32 API`
 - **[PDVPrinterSim](https://github.com/vhpontes/PDVPrinterSim)** — emulador visual de impressora térmica de rede (TCP/IP) que interpreta comandos ESC/POS, para testar impressão sem o equipamento.<br/>`C++` `SFML`
 - **[JustA2DGame](https://github.com/vhpontes/JustA2DGame)** — jogo 2D em Java puro, feito para estudar game loop, animação de sprites, colisão e pathfinding.<br/>`Java`
@@ -67,7 +68,7 @@ Instalação, configuração, administração e manutenção de:
 
 **Principais:** PHP · Vue.js · React · JavaScript / TypeScript · MySQL / MariaDB · PostgreSQL · Docker · PHPUnit · Playwright · OpenAPI · Git e CI/CD<br/>
 **Infraestrutura:** Red Hat Enterprise Linux · Oracle Database · Solaris · Windows Active Directory · FortiGate<br/>
-**Também:** Java · C++ · Lua<br/>
+**Também:** Java · C++ · Lua · Fortran<br/>
 **Práticas:** ADRs · diagramas C4 · docs-as-code · LGPD · acessibilidade (WCAG 2.1, eMAG) · desenvolvimento assistido por IA com revisão e verificação
 
 ---
